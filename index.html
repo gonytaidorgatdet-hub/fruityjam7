@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fruity Jam | Fresh Jams from Kampala</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Fruity Jam</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#flavors">Flavors</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Handmade in Kampala</p>
+          <h1>Fruity Jams from Muganzi Awongerewa Rd</h1>
+          <p>Discover breakfast spreads, gift-ready jars, and locally crafted flavors made with real fruit from Uganda.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Order Now</a>
+            <a class="btn btn-secondary" href="#flavors">See Flavors</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/fruity%20jam.png" alt="Fresh fruity jam jars" />
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container section-grid">
+        <div class="section-text">
+          <h2>Local Flavor, Freshly Made</h2>
+          <p>Fruity Jam brings you small-batch jams prepared with care on Muganzi Awongerewa Rd in Kampala. Each jar is made from ripe fruits, hand stirred, and gently cooked to preserve natural color and sweetness.</p>
+          <ul>
+            <li>Made with real fruit and simple ingredients</li>
+            <li>Family-owned and Kampala-based</li>
+            <li>Perfect for toast, desserts, and gifting</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <img src="images/bread.png" alt="Jar of jam" />
+          <div>
+            <h3>Visit Us</h3>
+            <p>Fruity Jam — Muganzi Awongerewa Rd, Kampala</p>
+            <p>Open Sunday to Friday</p>
+            <p>Fresh batches every week.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="flavors" id="flavors">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Our Best Sellers</p>
+          <h2>Popular Fruit Jam Flavors</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="flavor-card">
+            <h3>Mango Sunrise</h3>
+            <p>Bright, tropical mango jam with a smooth finish.</p>
+          </article>
+          <article class="flavor-card">
+            <h3>Strawberry Bliss</h3>
+            <p>Sweet strawberry goodness made with ripe berries.</p>
+          </article>
+          <article class="flavor-card">
+            <h3>Pineapple Passion</h3>
+            <p>Tangy pineapple jam that pairs beautifully with yogurt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Picture Perfect</p>
+          <h2>Our Fresh Jams</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="images/ankunda.png" alt="Jars of fruity jam" />
+          <img src="images/bella.png" alt="Handmade jam spread" />
+          <img src="images/bread.png" alt="Jam jar on a table" />
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container section-grid contact-grid">
+        <div>
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Order Your Jar Today</h2>
+          <p>Place an order for pickup or delivery across Kampala. We ship fresh jars directly from our kitchen to your table.</p>
+          <div class="contact-info">
+            <div>
+              <strong>Address</strong>
+              <p>Fruity Jam, Muganzi Awongerewa Rd, Kampala</p>
+            </div>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:+256703870830">+256703870830</a></p>
+              <p><a href="https://wa.me/256703870830" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></p>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <p>nankundabell@gmail.com</p>
+            </div>
+          </div>
+          <!-- Contact form: opens user's mail client with prefilled email -->
+          <form id="contact-form" class="contact-form" aria-label="Contact form">
+            <label for="cf-name">Your name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Nankunda Bella" />
+
+            <label for="cf-email">Your email</label>
+            <input id="cf-email" name="email" type="email" placeholder="you@example.com" />
+
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="Write your message here"></textarea>
+
+            <div class="contact-form-actions">
+              <button type="button" id="send-email-direct" class="btn btn-primary">Send Email (Direct)</button>
+              <button type="button" id="send-whatsapp" class="btn btn-secondary">Send via WhatsApp</button>
+              <a class="btn btn-secondary" href="mailto:nankundabell@gmail.com">Email Us</a>
+            </div>
+          </form>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:nankundabell@gmail.com">Email Us</a>
+            <a class="btn btn-secondary" href="https://wa.me/256703870830" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+          </div>
+        </div>        
+        <div class="map-card">
+          <iframe title="Fruity Jam location" src="https://www.google.com/maps?q=Fruity+Jam+Muganzi+Awongerewa+Rd+Kampala&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Fruity Jam. Fruity Jam — Muganzi Awongerewa Rd, Kampala.</p>
+      <p>Fresh jams, made locally.</p>
+    </div>
+  </footer>
+
+  <script src="jv.js"></script>
+</body>
+</html>
